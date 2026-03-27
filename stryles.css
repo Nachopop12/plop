@@ -1,0 +1,44 @@
+:root {
+  --primary: #2ECC71;
+  --secondary: #3498DB;
+  --dark: #2C3E50;
+  --light: #FFFFFF;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  color: var(--dark);
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--primary);
+  color: white;
+}
+
+.cta {
+  background: #F1C40F;
+  padding: 15px 25px;
+  text-decoration: none;
+  color: black;
+  border-radius: 5px;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+form input, form button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+}
